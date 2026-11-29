@@ -9,9 +9,9 @@
 
 <br/><br/>
 
-| **190+** | **240+** | **3** | **1800+** |
+| **220+** | **480+** | **5** | **20,000+** |
 |:--:|:--:|:--:|:--:|
-| <sub>stars earned</sub> | <sub>app downloads</sub> | <sub>apps shipped</sub> | <sub>clones in 14 days</sub> |
+| <sub>stars earned</sub> | <sub>app downloads</sub> | <sub>apps shipped</sub> | <sub>git clones</sub> |
 
 </div>
 
@@ -26,11 +26,11 @@
   <img alt="" src="https://raw.githubusercontent.com/Hash-7777/Hash-7777/main/assets/rule-light.svg" width="100%">
 </picture>
 
-## Shipped
+## Flagship
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td valign="top">
 
 ### [HashCortX](https://github.com/Hash-7777/HashCortX)
 
@@ -39,10 +39,25 @@ The local-first AI workspace for macOS and Windows. **Seven workspaces**: Chats,
 <sub>`Tauri` · `Rust` · `JavaScript`</sub>
 
 <a href="https://github.com/Hash-7777/HashCortX/stargazers"><img src="https://img.shields.io/github/stars/Hash-7777/HashCortX?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C" alt="stars"></a>
+<a href="https://github.com/Hash-7777/HashCortX/releases/latest"><img src="https://img.shields.io/github/v/release/Hash-7777/HashCortX?style=flat-square&logo=apple&color=7AA2F7&labelColor=12131C" alt="latest release"></a>
 <img src="https://img.shields.io/badge/-MIT-9ECE6A?style=flat-square&labelColor=12131C" alt="MIT">
 
 </td>
-<td width="33%" valign="top">
+<td width="290" align="center" valign="middle">
+
+<a href="https://trendshift.io/repositories/36185?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-36185" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/Hash-7777/HashCortX/main/docs/assets/trending-flames.svg" width="250" height="104" alt=""></a><br>
+<a href="https://trendshift.io/repositories/36185?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-36185" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/36185/daily" alt="HashCortX on Trendshift, repository of the day across all programming languages" width="250" height="55"/></a><br>
+<img src="https://raw.githubusercontent.com/Hash-7777/HashCortX/main/docs/assets/trending-caption.svg" width="250" height="40" alt="Trending across all programming languages">
+
+</td>
+</tr>
+</table>
+
+## Shipped
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### [HashNotch](https://github.com/Hash-7777/HashNotch)
 
@@ -54,7 +69,7 @@ The Dynamic Island every Mac deserves. What is playing, internet speed, battery,
 <img src="https://img.shields.io/badge/-GPL--3.0-9ECE6A?style=flat-square&labelColor=12131C" alt="GPL-3.0">
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 ### [HashMeterAi](https://github.com/Hash-7777/HashMeterAi)
 
@@ -67,24 +82,39 @@ The honest usage meter for AI coding tools. Counts **real measured tokens**, not
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### [HashCerebrum](https://github.com/Hash-7777/HashCerebrum)
+
+Your own medical research team on the desktop. A lead agent and four specialists — pharmacist, clinical research, evidence synthesis and genetics — search PubMed, trial registries and genetic databases, quote what the sources report, and write cited answers or full papers. Any model, cloud or local.
+
+<sub>`Tauri` · `React` · `Three.js`</sub>
+
+<a href="https://github.com/Hash-7777/HashCerebrum/releases/latest"><img src="https://img.shields.io/github/v/release/Hash-7777/HashCerebrum?style=flat-square&logo=apple&color=7AA2F7&labelColor=12131C" alt="latest release"></a>
+<img src="https://img.shields.io/badge/-AGPL--3.0-9ECE6A?style=flat-square&labelColor=12131C" alt="AGPL-3.0">
+
+</td>
+<td width="50%" valign="top">
+
+### [Hash LMG](https://github.com/Hash-7777/open-Hash-LMG)
+
+Describe a film in a sentence and get it designed, timed, scored and rendered on your own machine, with a video editor built in. A local model or your own cloud keys write the story; the app handles layout, motion, music and the video file.
+
+<sub>`Tauri` · `JavaScript`</sub>
+
+<a href="https://github.com/Hash-7777/open-Hash-LMG/releases/latest"><img src="https://img.shields.io/github/v/release/Hash-7777/open-Hash-LMG?style=flat-square&logo=apple&color=7AA2F7&labelColor=12131C" alt="latest release"></a>
+<img src="https://img.shields.io/badge/-GPL--3.0-9ECE6A?style=flat-square&labelColor=12131C" alt="GPL-3.0">
+
+</td>
+</tr>
 </table>
 
 ## In development
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### HashCerebrum
-
-A local-first medical-research workbench — a 3D anatomical brain that searches, cites and peer-reviews the literature. A query planner decomposes the question, specialist agents collaborate over a shared blackboard, and **every claim is graded against the evidence it cites** before you see it.
-
-<sub>`Tauri` · `React` · `Three.js`</sub>
-
-<img src="https://img.shields.io/badge/-AGPL--3.0-565F89?style=flat-square&labelColor=12131C" alt="AGPL-3.0">
-
-</td>
-<td width="50%" valign="top">
+<td valign="top">
 
 ### Barracudask
 
