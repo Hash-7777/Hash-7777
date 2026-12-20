@@ -6,9 +6,11 @@
 
 <br/><br/>
 
-| **260+** | **1,200+** | **7** | **2,100+** |
+<!-- stats:start -->
+| **260** | **1,240** | **7** | **21** |
 |:--:|:--:|:--:|:--:|
-| <sub>stars earned</sub> | <sub>app downloads</sub> | <sub>open-source apps</sub> | <sub>clones, 14 days</sub> |
+| <sub>stars earned</sub> | <sub>app downloads</sub> | <sub>open-source apps</sub> | <sub>followers</sub> |
+<!-- stats:end -->
 
 </div>
 
