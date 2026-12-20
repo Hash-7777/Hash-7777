@@ -1,9 +1,9 @@
 <div align="center">
 
-<picture>
+<a href="https://seifhashish.com"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hash-7777/Hash-7777/main/assets/hero-dark.svg">
   <img alt="Seif Hashish, pharmacist, angler and builder of local-first software. A barracuda swims to an angler's lure, takes it, and is reeled out of the water." src="https://raw.githubusercontent.com/Hash-7777/Hash-7777/main/assets/hero-light.svg" width="100%">
-</picture>
+</picture></a>
 
 <p><a href="https://seifhashish.com"><img src="https://img.shields.io/badge/seifhashish.com-12131C?style=flat-square&logo=safari&logoColor=7AA2F7" alt="Website"></a>&nbsp;<a href="https://www.linkedin.com/in/seif-hashish-s-w-h/"><img src="https://img.shields.io/badge/LinkedIn-12131C?style=flat-square&logo=linkedin&logoColor=7AA2F7" alt="LinkedIn"></a>&nbsp;<a href="https://github.com/Hash-7777?tab=followers"><img src="https://img.shields.io/github/followers/Hash-7777?style=flat-square&logo=github&label=Follow&labelColor=12131C&color=7AA2F7" alt="Followers"></a></p>
 
