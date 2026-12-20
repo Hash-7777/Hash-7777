@@ -7,7 +7,7 @@
 <br/><br/>
 
 <!-- stats:start -->
-| **250** | **1,240** | **7** | **21** |
+| **260** | **1,240** | **7** | **21** |
 |:--:|:--:|:--:|:--:|
 | <sub>stars earned</sub> | <sub>app downloads</sub> | <sub>open-source apps</sub> | <sub>followers</sub> |
 <!-- stats:end -->
