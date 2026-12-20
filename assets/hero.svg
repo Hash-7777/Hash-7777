@@ -42,7 +42,7 @@
 <linearGradient id="wt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B8DEF" stop-opacity=".16"/><stop offset="1" stop-color="#5B8DEF" stop-opacity="0"/></linearGradient>
 <linearGradient id="fx" x1="580" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient>
 <mask id="wm" maskUnits="userSpaceOnUse" x="0" y="0" width="1280" height="460"><rect x="0" y="0" width="1280" height="460" fill="url(#fx)"/></mask></defs>
-<g font-family="Georgia,'Times New Roman',serif"><text x="64" y="226" font-size="76" fill="#5878CF" letter-spacing="1">Seif Hashish</text></g>
+<g font-family="Georgia,'Times New Roman',serif"><text x="64" y="226" font-size="76" fill="#3B7BFF" letter-spacing="1">Seif Hashish</text></g>
 <g font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" letter-spacing="5"><text x="68" y="268" fill="#707DB3">PHARMACIST  ·  PHARM D  ·  <tspan fill="#D49A3A" font-weight="600">ANGLER</tspan></text>
 <text x="68" y="296" font-size="13" fill="#707DB3">BUILDER OF LOCAL-FIRST SOFTWARE</text><rect x="68" y="322" width="46" height="2" fill="#D49A3A"/></g>
 <g transform="translate(0,118)">
