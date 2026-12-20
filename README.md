@@ -54,11 +54,11 @@ The local-first AI workspace for macOS and Windows. **Seven workspaces**: Chats,
 </tr>
 </table>
 
-## Newest
+## New
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td valign="top">
 
 ### [HashGentic](https://github.com/Hash-7777/HashGentic-CLI)
 
@@ -70,19 +70,6 @@ An open-source **terminal coding agent** in Rust. Use a **local model (Ollama, L
 <a href="https://github.com/Hash-7777/HashGentic-CLI/releases/latest"><img src="https://img.shields.io/github/v/release/Hash-7777/HashGentic-CLI?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C" alt="latest release"></a>
 <a href="https://github.com/Hash-7777/HashGentic-CLI/releases"><img src="https://img.shields.io/github/downloads/Hash-7777/HashGentic-CLI/total?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C&label=downloads" alt="total downloads"></a>
 <img src="https://img.shields.io/badge/-MIT-9ECE6A?style=flat-square&labelColor=12131C" alt="MIT">
-
-</td>
-<td width="50%" valign="top">
-
-### [Barracudask](https://github.com/Hash-7777/Barracudask)
-
-A living **fishing atlas on a 3D globe**, open source. Ask any fish and an AI fish specialist flies the globe as it answers: migration routes, catch spots, real sighting records and live sea conditions, driven through tool calls rather than plain text. Bring your own AI keys, or run fully offline with Ollama. No account, no tracking. <sub>(The *angler* in me, in code.)</sub>
-
-<sub>`Tauri` · `Rust` · `globe.gl` · `AI agent` · `local LLM`</sub>
-
-<a href="https://github.com/Hash-7777/Barracudask/stargazers"><img src="https://img.shields.io/github/stars/Hash-7777/Barracudask?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C" alt="stars"></a>
-<a href="https://github.com/Hash-7777/Barracudask/releases"><img src="https://img.shields.io/github/downloads/Hash-7777/Barracudask/total?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C&label=downloads" alt="total downloads"></a>
-<img src="https://img.shields.io/badge/-Apache--2.0-9ECE6A?style=flat-square&labelColor=12131C" alt="Apache-2.0">
 
 </td>
 </tr>
@@ -144,6 +131,21 @@ Describe a film in a sentence and get it designed, timed, scored and rendered on
 <a href="https://github.com/Hash-7777/open-Hash-LMG/releases/latest"><img src="https://img.shields.io/github/v/release/Hash-7777/open-Hash-LMG?style=flat-square&logo=apple&color=7AA2F7&labelColor=12131C" alt="latest release"></a>
 <a href="https://github.com/Hash-7777/open-Hash-LMG/releases"><img src="https://img.shields.io/github/downloads/Hash-7777/open-Hash-LMG/total?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C&label=downloads" alt="total downloads"></a>
 <img src="https://img.shields.io/badge/-GPL--3.0-9ECE6A?style=flat-square&labelColor=12131C" alt="GPL-3.0">
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [Barracudask](https://github.com/Hash-7777/Barracudask)
+
+A living **fishing atlas on a 3D globe**, open source. Ask any fish and an AI fish specialist flies the globe as it answers: migration routes, catch spots, real sighting records and live sea conditions, driven through tool calls rather than plain text. Bring your own AI keys, or run fully offline with Ollama. No account, no tracking. <sub>(The *angler* in me, in code.)</sub>
+
+<sub>`Tauri` · `Rust` · `globe.gl` · `AI agent` · `local LLM`</sub>
+
+<a href="https://github.com/Hash-7777/Barracudask/stargazers"><img src="https://img.shields.io/github/stars/Hash-7777/Barracudask?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C" alt="stars"></a>
+<a href="https://github.com/Hash-7777/Barracudask/releases"><img src="https://img.shields.io/github/downloads/Hash-7777/Barracudask/total?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C&label=downloads" alt="total downloads"></a>
+<img src="https://img.shields.io/badge/-Apache--2.0-9ECE6A?style=flat-square&labelColor=12131C" alt="Apache-2.0">
 
 </td>
 </tr>
