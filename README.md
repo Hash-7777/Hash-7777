@@ -9,9 +9,9 @@
 
 <br/><br/>
 
-| **230+** | **600+** | **5** | **20,000+** |
+| **260+** | **1,200+** | **6** | **2,100+** |
 |:--:|:--:|:--:|:--:|
-| <sub>stars earned</sub> | <sub>app downloads</sub> | <sub>apps shipped</sub> | <sub>git clones</sub> |
+| <sub>stars earned</sub> | <sub>app downloads</sub> | <sub>apps shipped</sub> | <sub>git clones, last 14 days</sub> |
 
 </div>
 
@@ -48,6 +48,27 @@ The local-first AI workspace for macOS and Windows. **Seven workspaces**: Chats,
 <a href="https://trendshift.io/repositories/36185?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-36185" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hash-7777/HashCortX/main/docs/assets/trending-flames.svg"><img src="https://raw.githubusercontent.com/Hash-7777/HashCortX/main/docs/assets/trending-flames-light.svg" width="250" height="104" alt=""></picture></a><br>
 <a href="https://trendshift.io/repositories/36185?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-36185" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/36185/daily" alt="HashCortX on Trendshift, repository of the day across all programming languages" width="250" height="55"/></a><br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hash-7777/HashCortX/main/docs/assets/trending-caption.svg"><img src="https://raw.githubusercontent.com/Hash-7777/HashCortX/main/docs/assets/trending-caption-light.svg" width="250" height="40" alt="Trending across all programming languages"></picture>
+
+</td>
+</tr>
+</table>
+
+## New
+
+<table>
+<tr>
+<td valign="top">
+
+### [HashGentic](https://github.com/Hash-7777/HashGentic-CLI)
+
+An open-source **terminal coding agent** written in Rust. Run it with a **local model (Ollama, LM Studio)** or your own cloud keys, review every patch before it lands, and let it run your tests to prove the change works. It keeps a project checklist, edits Word, Excel and PDF files, makes motion graphics, and speaks with offline neural narration. One small binary for macOS, Linux and Windows, MIT licensed, no account and no telemetry.
+
+<sub>`Rust` · `ratatui` · `terminal` · `CLI` · `AI coding agent` · `local LLM`</sub>
+
+<a href="https://github.com/Hash-7777/HashGentic-CLI/stargazers"><img src="https://img.shields.io/github/stars/Hash-7777/HashGentic-CLI?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C" alt="stars"></a>
+<a href="https://github.com/Hash-7777/HashGentic-CLI/releases/latest"><img src="https://img.shields.io/github/v/release/Hash-7777/HashGentic-CLI?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C" alt="latest release"></a>
+<a href="https://github.com/Hash-7777/HashGentic-CLI/releases"><img src="https://img.shields.io/github/downloads/Hash-7777/HashGentic-CLI/total?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C&label=downloads" alt="total downloads"></a>
+<img src="https://img.shields.io/badge/-MIT-9ECE6A?style=flat-square&labelColor=12131C" alt="MIT">
 
 </td>
 </tr>
