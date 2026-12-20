@@ -25,10 +25,6 @@
 
 ## Flagship
 
-<table>
-<tr>
-<td valign="top">
-
 ### [HashCortX](https://github.com/Hash-7777/HashCortX)
 
 The local-first AI workspace for macOS and Windows. **Seven workspaces**: Chats, HashCoder, Agent Swarm, 3D Forge, ERP, Finance and Sandbox. **21 cloud providers**, or fully offline with Ollama. A **local knowledge base (RAG)** searched on your machine, nine specialist agents, real Python in a sandbox. No backend, no account.
@@ -40,22 +36,17 @@ The local-first AI workspace for macOS and Windows. **Seven workspaces**: Chats,
 <a href="https://github.com/Hash-7777/HashCortX/releases"><img src="https://img.shields.io/github/downloads/Hash-7777/HashCortX/total?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C&label=downloads" alt="total downloads"></a>
 <img src="https://img.shields.io/badge/-MIT-9ECE6A?style=flat-square&labelColor=12131C" alt="MIT">
 
-</td>
-<td width="290" align="center" valign="middle">
+<div align="center">
 
 <a href="https://trendshift.io/repositories/36185?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-36185" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hash-7777/HashCortX/main/docs/assets/trending-flames.svg"><img src="https://raw.githubusercontent.com/Hash-7777/HashCortX/main/docs/assets/trending-flames-light.svg" width="250" height="104" alt=""></picture></a><br>
 <a href="https://trendshift.io/repositories/36185?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-36185" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/36185/daily" alt="HashCortX on Trendshift, repository of the day across all programming languages" width="250" height="55"/></a><br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hash-7777/HashCortX/main/docs/assets/trending-caption.svg"><img src="https://raw.githubusercontent.com/Hash-7777/HashCortX/main/docs/assets/trending-caption-light.svg" width="250" height="40" alt="Trending across all programming languages"></picture>
 
-</td>
-</tr>
-</table>
+</div>
+
+<br/>
 
 ## New
-
-<table>
-<tr>
-<td valign="top">
 
 ### [HashGentic](https://github.com/Hash-7777/HashGentic-CLI)
 
@@ -68,15 +59,9 @@ An open-source **terminal coding agent** in Rust. Use a **local model (Ollama, L
 <a href="https://github.com/Hash-7777/HashGentic-CLI/releases"><img src="https://img.shields.io/github/downloads/Hash-7777/HashGentic-CLI/total?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C&label=downloads" alt="total downloads"></a>
 <img src="https://img.shields.io/badge/-MIT-9ECE6A?style=flat-square&labelColor=12131C" alt="MIT">
 
-</td>
-</tr>
-</table>
+<br/>
 
 ## Shipped
-
-<table>
-<tr>
-<td width="50%" valign="top">
 
 ### [HashNotch](https://github.com/Hash-7777/HashNotch)
 
@@ -88,8 +73,7 @@ The Dynamic Island every Mac deserves. What is playing, internet speed, battery,
 <a href="https://github.com/Hash-7777/HashNotch/releases"><img src="https://img.shields.io/github/downloads/Hash-7777/HashNotch/total?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C&label=downloads" alt="total downloads"></a>
 <img src="https://img.shields.io/badge/-GPL--3.0-9ECE6A?style=flat-square&labelColor=12131C" alt="GPL-3.0">
 
-</td>
-<td width="50%" valign="top">
+<br/>
 
 ### [HashMeterAi](https://github.com/Hash-7777/HashMeterAi)
 
@@ -101,10 +85,7 @@ The honest usage meter for AI coding tools. Counts **real measured tokens**, not
 <a href="https://github.com/Hash-7777/HashMeterAi/releases"><img src="https://img.shields.io/github/downloads/Hash-7777/HashMeterAi/total?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C&label=downloads" alt="total downloads"></a>
 <img src="https://img.shields.io/badge/-Apache--2.0-9ECE6A?style=flat-square&labelColor=12131C" alt="Apache-2.0">
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<br/>
 
 ### [HashCerebrum](https://github.com/Hash-7777/HashCerebrum)
 
@@ -116,8 +97,7 @@ Your own medical research team on the desktop. A lead agent and four specialists
 <a href="https://github.com/Hash-7777/HashCerebrum/releases"><img src="https://img.shields.io/github/downloads/Hash-7777/HashCerebrum/total?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C&label=downloads" alt="total downloads"></a>
 <img src="https://img.shields.io/badge/-AGPL--3.0-9ECE6A?style=flat-square&labelColor=12131C" alt="AGPL-3.0">
 
-</td>
-<td width="50%" valign="top">
+<br/>
 
 ### [Hash LMG](https://github.com/Hash-7777/open-Hash-LMG)
 
@@ -129,10 +109,7 @@ Describe a film in a sentence and get it designed, timed, scored and rendered on
 <a href="https://github.com/Hash-7777/open-Hash-LMG/releases"><img src="https://img.shields.io/github/downloads/Hash-7777/open-Hash-LMG/total?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C&label=downloads" alt="total downloads"></a>
 <img src="https://img.shields.io/badge/-GPL--3.0-9ECE6A?style=flat-square&labelColor=12131C" alt="GPL-3.0">
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<br/>
 
 ### [Barracudask](https://github.com/Hash-7777/Barracudask)
 
@@ -144,9 +121,7 @@ A living **fishing atlas on a 3D globe**, open source. Ask any fish and an AI fi
 <a href="https://github.com/Hash-7777/Barracudask/releases"><img src="https://img.shields.io/github/downloads/Hash-7777/Barracudask/total?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C&label=downloads" alt="total downloads"></a>
 <img src="https://img.shields.io/badge/-Apache--2.0-9ECE6A?style=flat-square&labelColor=12131C" alt="Apache-2.0">
 
-</td>
-</tr>
-</table>
+<br/>
 
 ## What my apps are built with
 
