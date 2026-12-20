@@ -2,16 +2,16 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hash-7777/Hash-7777/main/assets/hero-dark.svg">
-  <img alt="Seif Hashish — pharmacist, Pharm D, builder of local-first software" src="https://raw.githubusercontent.com/Hash-7777/Hash-7777/main/assets/hero-light.svg" width="100%">
+  <img alt="Seif Hashish, pharmacist, angler and builder of local-first software. A barracuda swims to an angler's lure, takes it, and is reeled out of the water." src="https://raw.githubusercontent.com/Hash-7777/Hash-7777/main/assets/hero-light.svg" width="100%">
 </picture>
 
 <p><a href="https://seifhashish.com"><img src="https://img.shields.io/badge/seifhashish.com-12131C?style=flat-square&logo=safari&logoColor=7AA2F7" alt="Website"></a>&nbsp;<a href="https://www.linkedin.com/in/seif-hashish-s-w-h/"><img src="https://img.shields.io/badge/LinkedIn-12131C?style=flat-square&logo=linkedin&logoColor=7AA2F7" alt="LinkedIn"></a>&nbsp;<a href="https://github.com/Hash-7777?tab=followers"><img src="https://img.shields.io/github/followers/Hash-7777?style=flat-square&logo=github&label=Follow&labelColor=12131C&color=7AA2F7" alt="Followers"></a></p>
 
 <br/><br/>
 
-| **260+** | **1,200+** | **6** | **2,100+** |
+| **260+** | **1,200+** | **7** | **2,100+** |
 |:--:|:--:|:--:|:--:|
-| <sub>stars earned</sub> | <sub>app downloads</sub> | <sub>apps shipped</sub> | <sub>git clones, last 14 days</sub> |
+| <sub>stars earned</sub> | <sub>app downloads</sub> | <sub>open-source apps</sub> | <sub>git clones, last 14 days</sub> |
 
 </div>
 
@@ -40,6 +40,7 @@ The local-first AI workspace for macOS and Windows. **Seven workspaces**: Chats,
 
 <a href="https://github.com/Hash-7777/HashCortX/stargazers"><img src="https://img.shields.io/github/stars/Hash-7777/HashCortX?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C" alt="stars"></a>
 <a href="https://github.com/Hash-7777/HashCortX/releases/latest"><img src="https://img.shields.io/github/v/release/Hash-7777/HashCortX?style=flat-square&logo=apple&color=7AA2F7&labelColor=12131C" alt="latest release"></a>
+<a href="https://github.com/Hash-7777/HashCortX/releases"><img src="https://img.shields.io/github/downloads/Hash-7777/HashCortX/total?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C&label=downloads" alt="total downloads"></a>
 <img src="https://img.shields.io/badge/-MIT-9ECE6A?style=flat-square&labelColor=12131C" alt="MIT">
 
 </td>
@@ -53,15 +54,15 @@ The local-first AI workspace for macOS and Windows. **Seven workspaces**: Chats,
 </tr>
 </table>
 
-## New
+## Newest
 
 <table>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 
 ### [HashGentic](https://github.com/Hash-7777/HashGentic-CLI)
 
-An open-source **terminal coding agent** written in Rust. Run it with a **local model (Ollama, LM Studio)** or your own cloud keys, review every patch before it lands, and let it run your tests to prove the change works. It keeps a project checklist, edits Word, Excel and PDF files, makes motion graphics, and speaks with offline neural narration. One small binary for macOS, Linux and Windows, MIT licensed, no account and no telemetry.
+An open-source **terminal coding agent** in Rust. Use a **local model (Ollama, LM Studio)** or your own cloud keys, review every patch before it lands, and let it run your tests to prove the change works. Project checklists, Word, Excel and PDF editing, motion graphics and offline neural narration. One small binary for macOS, Linux and Windows. No account, no telemetry.
 
 <sub>`Rust` · `ratatui` · `terminal` · `CLI` · `AI coding agent` · `local LLM`</sub>
 
@@ -69,6 +70,19 @@ An open-source **terminal coding agent** written in Rust. Run it with a **local 
 <a href="https://github.com/Hash-7777/HashGentic-CLI/releases/latest"><img src="https://img.shields.io/github/v/release/Hash-7777/HashGentic-CLI?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C" alt="latest release"></a>
 <a href="https://github.com/Hash-7777/HashGentic-CLI/releases"><img src="https://img.shields.io/github/downloads/Hash-7777/HashGentic-CLI/total?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C&label=downloads" alt="total downloads"></a>
 <img src="https://img.shields.io/badge/-MIT-9ECE6A?style=flat-square&labelColor=12131C" alt="MIT">
+
+</td>
+<td width="50%" valign="top">
+
+### [Barracudask](https://github.com/Hash-7777/Barracudask)
+
+A living **fishing atlas on a 3D globe**, open source. Ask any fish and an AI fish specialist flies the globe as it answers: migration routes, catch spots, real sighting records and live sea conditions, driven through tool calls rather than plain text. Bring your own AI keys, or run fully offline with Ollama. No account, no tracking. <sub>(The *angler* in me, in code.)</sub>
+
+<sub>`Tauri` · `Rust` · `globe.gl` · `AI agent` · `local LLM`</sub>
+
+<a href="https://github.com/Hash-7777/Barracudask/stargazers"><img src="https://img.shields.io/github/stars/Hash-7777/Barracudask?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C" alt="stars"></a>
+<a href="https://github.com/Hash-7777/Barracudask/releases"><img src="https://img.shields.io/github/downloads/Hash-7777/Barracudask/total?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C&label=downloads" alt="total downloads"></a>
+<img src="https://img.shields.io/badge/-Apache--2.0-9ECE6A?style=flat-square&labelColor=12131C" alt="Apache-2.0">
 
 </td>
 </tr>
@@ -87,6 +101,7 @@ The Dynamic Island every Mac deserves. What is playing, internet speed, battery,
 <sub>`Swift` · `SwiftUI` · `AppKit`</sub>
 
 <a href="https://github.com/Hash-7777/HashNotch/releases/latest"><img src="https://img.shields.io/github/v/release/Hash-7777/HashNotch?style=flat-square&logo=apple&color=7AA2F7&labelColor=12131C" alt="latest release"></a>
+<a href="https://github.com/Hash-7777/HashNotch/releases"><img src="https://img.shields.io/github/downloads/Hash-7777/HashNotch/total?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C&label=downloads" alt="total downloads"></a>
 <img src="https://img.shields.io/badge/-GPL--3.0-9ECE6A?style=flat-square&labelColor=12131C" alt="GPL-3.0">
 
 </td>
@@ -99,6 +114,7 @@ The honest usage meter for AI coding tools. Counts **real measured tokens**, not
 <sub>`Tauri` · `Rust`</sub>
 
 <a href="https://github.com/Hash-7777/HashMeterAi/stargazers"><img src="https://img.shields.io/github/stars/Hash-7777/HashMeterAi?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C" alt="stars"></a>
+<a href="https://github.com/Hash-7777/HashMeterAi/releases"><img src="https://img.shields.io/github/downloads/Hash-7777/HashMeterAi/total?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C&label=downloads" alt="total downloads"></a>
 <img src="https://img.shields.io/badge/-Apache--2.0-9ECE6A?style=flat-square&labelColor=12131C" alt="Apache-2.0">
 
 </td>
@@ -113,6 +129,7 @@ Your own medical research team on the desktop. A lead agent and four specialists
 <sub>`Tauri` · `React` · `Three.js`</sub>
 
 <a href="https://github.com/Hash-7777/HashCerebrum/releases/latest"><img src="https://img.shields.io/github/v/release/Hash-7777/HashCerebrum?style=flat-square&logo=apple&color=7AA2F7&labelColor=12131C" alt="latest release"></a>
+<a href="https://github.com/Hash-7777/HashCerebrum/releases"><img src="https://img.shields.io/github/downloads/Hash-7777/HashCerebrum/total?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C&label=downloads" alt="total downloads"></a>
 <img src="https://img.shields.io/badge/-AGPL--3.0-9ECE6A?style=flat-square&labelColor=12131C" alt="AGPL-3.0">
 
 </td>
@@ -125,23 +142,8 @@ Describe a film in a sentence and get it designed, timed, scored and rendered on
 <sub>`Tauri` · `JavaScript`</sub>
 
 <a href="https://github.com/Hash-7777/open-Hash-LMG/releases/latest"><img src="https://img.shields.io/github/v/release/Hash-7777/open-Hash-LMG?style=flat-square&logo=apple&color=7AA2F7&labelColor=12131C" alt="latest release"></a>
+<a href="https://github.com/Hash-7777/open-Hash-LMG/releases"><img src="https://img.shields.io/github/downloads/Hash-7777/open-Hash-LMG/total?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C&label=downloads" alt="total downloads"></a>
 <img src="https://img.shields.io/badge/-GPL--3.0-9ECE6A?style=flat-square&labelColor=12131C" alt="GPL-3.0">
-
-</td>
-</tr>
-</table>
-
-## In development
-
-<table>
-<tr>
-<td valign="top">
-
-### Barracudask
-
-A living fishing atlas on a 3D globe, with an AI fish specialist that flies the earth to show migrations and catch spots — an agent driving a real interface through tool calls, not returning text. <sub>(The *angler* in me, in code.)</sub>
-
-<sub>`Tauri` · `Rust` · `globe.gl`</sub>
 
 </td>
 </tr>
