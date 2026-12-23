@@ -29,7 +29,7 @@
 
 ### [HashCortX](https://github.com/Hash-7777/HashCortX)
 
-The local-first AI workspace for macOS and Windows. **Seven workspaces**: Chats, HashCoder, Agent Swarm, 3D Forge, ERP, Finance and Sandbox. **21 cloud providers**, or fully offline with Ollama. A **local knowledge base (RAG)** searched on your machine, nine specialist agents, real Python in a sandbox. No backend, no account.
+The local-first AI workspace for macOS, Intel Macs too, and Windows. **Seven workspaces**: Chats, HashGentic, Agent Swarm, 3D Forge, ERP, Finance and Sandbox. **22 cloud providers**, or fully offline with Ollama, and a **local knowledge base (RAG)** searched on your machine. **New in 5.0**: a shop's till you talk to, Word and Excel files, your own Chrome, skills and short films, with the agent's commands **in a sandbox on Windows, Linux and macOS**. No backend, no account.
 
 <sub>`Tauri` · `Rust` · `JavaScript`</sub>
 
