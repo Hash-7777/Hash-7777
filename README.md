@@ -36,19 +36,36 @@ The local-first AI workspace for macOS, Intel Macs too, and Windows. **Seven wor
 <a href="https://github.com/Hash-7777/HashCortX/stargazers"><img src="https://img.shields.io/github/stars/Hash-7777/HashCortX?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C" alt="stars"></a>
 <a href="https://github.com/Hash-7777/HashCortX/releases/latest"><img src="https://img.shields.io/github/v/release/Hash-7777/HashCortX?style=flat-square&logo=apple&color=7AA2F7&labelColor=12131C" alt="latest release"></a>
 <a href="https://github.com/Hash-7777/HashCortX/releases"><img src="https://img.shields.io/github/downloads/Hash-7777/HashCortX/total?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C&label=downloads" alt="total downloads"></a>
+<a href="https://youtu.be/tBiU9rXBn6I"><img src="https://img.shields.io/badge/Watch%20the%205.0%20film-12131C?style=flat-square&logo=youtube&logoColor=7AA2F7" alt="Watch the 5.0 film"></a>
 <img src="https://img.shields.io/badge/-MIT-9ECE6A?style=flat-square&labelColor=12131C" alt="MIT">
 
 <div align="center">
 
-<a href="https://trendshift.io/repositories/36185?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-36185" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hash-7777/HashCortX/main/docs/assets/trending-flames.svg"><img src="https://raw.githubusercontent.com/Hash-7777/HashCortX/main/docs/assets/trending-flames-light.svg" width="250" height="104" alt=""></picture></a><br>
-<a href="https://trendshift.io/repositories/36185?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-36185" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://trendshift.io/api/badge/trendshift/repositories/36185/daily?theme=dark"><img src="https://trendshift.io/api/badge/trendshift/repositories/36185/daily" alt="HashCortX on Trendshift, repository of the day across all programming languages" width="250" height="55"/></picture></a><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hash-7777/HashCortX/main/docs/assets/trending-caption.svg"><img src="https://raw.githubusercontent.com/Hash-7777/HashCortX/main/docs/assets/trending-caption-light.svg" width="250" height="40" alt="Trending across all programming languages"></picture>
+<a href="https://repo.tinix.ai/en/project/hash-7777-hashcortx-b056258c-4a54-4c98-8544-3a9e996777b8#:~:text=Featured%20achievements"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hash-7777/HashCortX/main/docs/assets/awards/desktop-apps-dark.svg"><img src="https://raw.githubusercontent.com/Hash-7777/HashCortX/main/docs/assets/awards/desktop-apps-light.svg" width="138" height="172" alt="Number 1, Desktop apps: repository of the month, TiniX, Aug 2026"></picture></a>
+<a href="https://repo.tinix.ai/en/project/hash-7777-hashcortx-b056258c-4a54-4c98-8544-3a9e996777b8#:~:text=Featured%20achievements"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hash-7777/HashCortX/main/docs/assets/awards/tauri-apps-dark.svg"><img src="https://raw.githubusercontent.com/Hash-7777/HashCortX/main/docs/assets/awards/tauri-apps-light.svg" width="138" height="172" alt="Number 2, Tauri apps: repository of the week, TiniX, Oct 2026"></picture></a>
+<a href="https://trendshift.io/repositories/36185"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hash-7777/HashCortX/main/docs/assets/awards/all-languages-and-javascript-dark.svg"><img src="https://raw.githubusercontent.com/Hash-7777/HashCortX/main/docs/assets/awards/all-languages-and-javascript-light.svg" width="280" height="172" alt="Number 7, All languages: repository of the day, Trendshift, Oct 2026. Number 21, JavaScript: repository of the day, Trendshift, May 2026"></picture></a>
+
+<sub><a href="https://github.com/Hash-7777/HashCortX#readme">All thirteen awards</a></sub>
 
 </div>
 
 <br/>
 
 ## New
+
+### [Opus 5.6 Blender Motion Graphics Skill](https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill)
+
+<a href="https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill"><img src="https://raw.githubusercontent.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill/main/showcase/banner.webp" alt="Four solid blocks are typed as the word TEXT, turn a quarter, and the same blocks read FILM" width="100%"></a>
+
+**Text in. Film out.** Say one sentence and your AI agent makes the film: it finds the idea, builds real 3D scenes in **Blender**, reads the words in **your own cloned voice**, composes the music, and builds the hooks on the **psychology of attention**. It made the whole [HashCortX 5 film](https://youtu.be/tBiU9rXBn6I) on one small laptop. The voices stay on your computer.
+
+<sub>`Blender` · `Python` · `AI agent skill` · `voice cloning` · `motion graphics`</sub>
+
+<a href="https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill/stargazers"><img src="https://img.shields.io/github/stars/Hash-7777/Opus-5.6_blender_motion_graphics_skill?style=flat-square&logo=github&color=7AA2F7&labelColor=12131C" alt="stars"></a>
+<a href="https://youtu.be/tBiU9rXBn6I"><img src="https://img.shields.io/badge/See%20what%20it%20made-12131C?style=flat-square&logo=youtube&logoColor=7AA2F7" alt="See what it made"></a>
+<img src="https://img.shields.io/badge/-MIT-9ECE6A?style=flat-square&labelColor=12131C" alt="MIT">
+
+<br/>
 
 ### [HashGentic](https://github.com/Hash-7777/HashGentic-CLI)
 
