@@ -55,7 +55,9 @@ The local-first AI workspace for macOS, Intel Macs too, and Windows. **Seven wor
 
 ### [Opus 5.6 Blender Motion Graphics Skill](https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill)
 
-<a href="https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill"><img src="https://raw.githubusercontent.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill/main/showcase/banner.webp" alt="Four solid blocks are typed as the word TEXT, turn a quarter, and the same blocks read FILM" width="100%"></a>
+<a href="https://youtu.be/tBiU9rXBn6I"><img src="https://raw.githubusercontent.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill/main/assets/hashcortx-5-film.webp" alt="The HashCortX 5 release film, made with this skill: a robot hand reaches for a gold coin on a space station, everything turns to wire mesh, stars build a star, and a beam rises over Egypt at night. Click to watch it" width="100%"></a>
+
+<sub>Earth maps by <a href="https://www.solarsystemscope.com/textures/">Solar System Scope</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, changed for the film.</sub>
 
 **Text in. Film out.** Say one sentence and your AI agent makes the film: it finds the idea, builds real 3D scenes in **Blender**, reads the words in **your own cloned voice**, composes the music, and builds the hooks on the **psychology of attention**. It made the whole [HashCortX 5 film](https://youtu.be/tBiU9rXBn6I) on one small laptop. The voices stay on your computer.
 
